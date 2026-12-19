@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:28:35.636291+00:00",
+  "updatedAt": "2026-12-18T20:53:54.245264+00:00",
   "status": "ok",
   "courseCount": 6,
   "grades": [
@@ -119,13 +119,5 @@
     }
   ],
   "schedule": [],
-  "attendance": [],
-  "cafeteria": [
-    {
-      "date": "Güncel",
-      "meal": "Öğle / Akşam",
-      "menu": "8 Aralık EduRoam Kablosuz İnternet Erişimi ve GetEduRoam Uygulaması Kullanıma Açıldı"
-    }
-  ],
-  "announcements": []
+  "attendance": []
 }
