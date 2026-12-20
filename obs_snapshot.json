@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:53:54.245264+00:00",
+  "updatedAt": "2026-12-20T19:48:57.470948+00:00",
   "status": "ok",
   "courseCount": 6,
   "grades": [
@@ -46,14 +46,14 @@
       "code": "BİLM205-2019",
       "name": "Biçimsel Diller ve Özdevinirler",
       "midterm": "Sonuçlandırılmadı",
-      "final": "--",
+      "final": "Vize : --",
       "letter": "İstatistik",
       "raw": [
         "1",
         "BİLM205-2019",
         "Biçimsel Diller ve Özdevinirler",
         "Sonuçlandırılmadı",
-        "",
+        "Vize : --",
         "--",
         "--",
         "--",
@@ -119,5 +119,13 @@
     }
   ],
   "schedule": [],
-  "attendance": []
+  "attendance": [],
+  "cafeteria": [
+    {
+      "date": "Güncel",
+      "meal": "Öğle / Akşam",
+      "menu": "8 Aralık EduRoam Kablosuz İnternet Erişimi ve GetEduRoam Uygulaması Kullanıma Açıldı"
+    }
+  ],
+  "announcements": []
 }
