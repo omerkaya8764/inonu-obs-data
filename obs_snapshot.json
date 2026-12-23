@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:16:07.885915+00:00",
+  "updatedAt": "2026-12-23T14:58:48.889411+00:00",
   "status": "ok",
   "courseCount": 6,
   "grades": [
@@ -46,14 +46,14 @@
       "code": "BİLM205-2019",
       "name": "Biçimsel Diller ve Özdevinirler",
       "midterm": "Sonuçlandırılmadı",
-      "final": "Vize : --",
+      "final": "Vize : 25",
       "letter": "İstatistik",
       "raw": [
         "1",
         "BİLM205-2019",
         "Biçimsel Diller ve Özdevinirler",
         "Sonuçlandırılmadı",
-        "Vize : --",
+        "Vize : 25",
         "--",
         "--",
         "--",
