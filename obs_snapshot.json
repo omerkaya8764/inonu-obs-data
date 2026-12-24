@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:51:25.886711+00:00",
+  "updatedAt": "2026-12-18T20:53:54.245264+00:00",
   "status": "ok",
   "courseCount": 6,
   "grades": [
@@ -8,14 +8,14 @@
       "code": "BİLM201-2021",
       "name": "Veri Yapıları",
       "midterm": "Sonuçlandırılmadı",
-      "final": "Vize : 51",
+      "final": "Vize : --",
       "letter": "İstatistik",
       "raw": [
         "1",
         "BİLM201-2021",
         "Veri Yapıları",
         "Sonuçlandırılmadı",
-        "Vize : 51",
+        "Vize : --",
         "--",
         "--",
         "--",
@@ -46,14 +46,14 @@
       "code": "BİLM205-2019",
       "name": "Biçimsel Diller ve Özdevinirler",
       "midterm": "Sonuçlandırılmadı",
-      "final": "Vize : 25",
+      "final": "--",
       "letter": "İstatistik",
       "raw": [
         "1",
         "BİLM205-2019",
         "Biçimsel Diller ve Özdevinirler",
         "Sonuçlandırılmadı",
-        "Vize : 25",
+        "",
         "--",
         "--",
         "--",
@@ -119,13 +119,5 @@
     }
   ],
   "schedule": [],
-  "attendance": [],
-  "cafeteria": [
-    {
-      "date": "Güncel",
-      "meal": "Öğle / Akşam",
-      "menu": "8 Aralık EduRoam Kablosuz İnternet Erişimi ve GetEduRoam Uygulaması Kullanıma Açıldı"
-    }
-  ],
-  "announcements": []
+  "attendance": []
 }
