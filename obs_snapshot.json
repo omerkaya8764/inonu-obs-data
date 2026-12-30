@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:53:54.245264+00:00",
+  "updatedAt": "2026-12-30T15:27:21.120536+00:00",
   "status": "ok",
   "courseCount": 6,
   "grades": [
@@ -8,14 +8,14 @@
       "code": "BİLM201-2021",
       "name": "Veri Yapıları",
       "midterm": "Sonuçlandırılmadı",
-      "final": "Vize : --",
+      "final": "Vize : 51",
       "letter": "İstatistik",
       "raw": [
         "1",
         "BİLM201-2021",
         "Veri Yapıları",
         "Sonuçlandırılmadı",
-        "Vize : --",
+        "Vize : 51",
         "--",
         "--",
         "--",
@@ -27,14 +27,14 @@
       "code": "BİLM203-2022",
       "name": "Nesne Tabanlı Programlama",
       "midterm": "Sonuçlandırılmadı",
-      "final": "--",
+      "final": "Vize : 50",
       "letter": "İstatistik",
       "raw": [
         "1",
         "BİLM203-2022",
         "Nesne Tabanlı Programlama",
         "Sonuçlandırılmadı",
-        "",
+        "Vize : 50",
         "--",
         "--",
         "--",
@@ -46,14 +46,14 @@
       "code": "BİLM205-2019",
       "name": "Biçimsel Diller ve Özdevinirler",
       "midterm": "Sonuçlandırılmadı",
-      "final": "--",
+      "final": "Vize : 25",
       "letter": "İstatistik",
       "raw": [
         "1",
         "BİLM205-2019",
         "Biçimsel Diller ve Özdevinirler",
         "Sonuçlandırılmadı",
-        "",
+        "Vize : 25",
         "--",
         "--",
         "--",
@@ -84,14 +84,14 @@
       "code": "BİLM289-2022",
       "name": "Veri Organizasyonu",
       "midterm": "Sonuçlandırılmadı",
-      "final": "Vize : 78",
+      "final": "Vize : 78 Final : --",
       "letter": "İstatistik",
       "raw": [
         "1",
         "BİLM289-2022",
         "Veri Organizasyonu",
         "Sonuçlandırılmadı",
-        "Vize : 78",
+        "Vize : 78 Final : --",
         "--",
         "--",
         "--",
@@ -119,5 +119,7 @@
     }
   ],
   "schedule": [],
-  "attendance": []
+  "attendance": [],
+  "cafeteria": [],
+  "announcements": []
 }
