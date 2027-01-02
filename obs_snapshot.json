@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:03:54.597416+00:00",
+  "updatedAt": "2027-01-02T00:43:56.552255+00:00",
   "status": "ok",
   "courseCount": 6,
   "grades": [
@@ -120,12 +120,6 @@
   ],
   "schedule": [],
   "attendance": [],
-  "cafeteria": [
-    {
-      "date": "Güncel",
-      "meal": "Öğle / Akşam",
-      "menu": "31 Aralık Rektörümüz Prof. Dr. Nusret AKPOLAT’ın Yeni Yıl Mesajı"
-    }
-  ],
+  "cafeteria": [],
   "announcements": []
 }
